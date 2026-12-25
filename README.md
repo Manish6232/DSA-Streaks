@@ -327,6 +327,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Manish6232/DSA-Streaks/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manish6232/DSA-Streaks/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Manish6232/DSA-Streaks/tree/master/1254-number-of-closed-islands) |
@@ -440,6 +441,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manish6232/DSA-Streaks/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Manish6232/DSA-Streaks/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Manish6232/DSA-Streaks/tree/master/1267-count-servers-that-communicate) |
@@ -460,6 +462,7 @@
 | [0486-predict-the-winner](https://github.com/Manish6232/DSA-Streaks/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/Manish6232/DSA-Streaks/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Manish6232/DSA-Streaks/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Manish6232/DSA-Streaks/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Manish6232/DSA-Streaks/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/1140-stone-game-ii) |
@@ -633,6 +636,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manish6232/DSA-Streaks/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Manish6232/DSA-Streaks/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Manish6232/DSA-Streaks/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Manish6232/DSA-Streaks/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
