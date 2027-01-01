@@ -316,6 +316,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Manish6232/DSA-Streaks/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Manish6232/DSA-Streaks/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/Manish6232/DSA-Streaks/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manish6232/DSA-Streaks/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/Manish6232/DSA-Streaks/tree/master/1201-ugly-number-iii) |
@@ -871,4 +872,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Manish6232/DSA-Streaks/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Manish6232/DSA-Streaks/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
